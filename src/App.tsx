@@ -5,8 +5,17 @@ import ProjectsSection from './components/ProjectsSection';
 import CaseStudiesSection from './components/CaseStudiesSection';
 import ContactSection from './components/ContactSection';
 import Footer from './components/Footer';
+import { useEffect } from 'react';
+import { useTranslation } from 'react-i18next';
 
 function App() {
+  const { i18n } = useTranslation();
+
+  useEffect(() => {
+    document.documentElement.dir = i18n.language === 'ar' ? 'rtl' : 'ltr';
+    document.documentElement.lang = i18n.language;
+  }, [i18n.language]);
+
   return (
     <>
       {/* Ambient Glow */}

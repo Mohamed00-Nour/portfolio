@@ -1,7 +1,10 @@
 import React from 'react';
 import heroUrl from '../assets/hero.png';
+import { useTranslation } from 'react-i18next';
 
 const HeroSection: React.FC = () => {
+  const { t } = useTranslation();
+
   return (
     <section
       className="max-w-container-max mx-auto px-margin-mobile md:px-gutter min-h-[80vh] flex flex-col md:flex-row items-center gap-16 py-section-gap"
@@ -9,24 +12,24 @@ const HeroSection: React.FC = () => {
     >
       <div className="flex-1 space-y-8">
         <h1 className="font-headline-lg-mobile md:font-headline-xl text-headline-lg-mobile md:text-headline-xl text-on-surface">
-          Mohamed Noor:<br />
-          Engineering <span className="text-primary">Robust Systems</span> &amp; Crafting <span className="text-primary">Premium Brands</span>.
+          {t('hero.titlePart1')}<br />
+          {t('hero.titlePart2')} <span className="text-primary">{t('hero.titlePart3')}</span> {t('hero.titlePart4')} <span className="text-primary">{t('hero.titlePart5')}</span>
         </h1>
         <p className="font-body-md text-body-md text-on-surface-variant max-w-2xl">
-          Specialized in backend infrastructure, cloud orchestration, cross-platform mobile applications, and high-fidelity graphic design. Bridging the gap between complex DevOps and compelling user experiences.
+          {t('hero.description')}
         </p>
         <div className="flex flex-wrap gap-4 pt-4">
           <a
             className="font-label-md text-label-md px-8 py-4 bg-primary text-background uppercase tracking-wider rounded hover:bg-primary/90 transition-colors duration-300"
             href="#projects"
           >
-            View Projects
+            {t('hero.btnProjects')}
           </a>
           <a
             className="font-label-md text-label-md px-8 py-4 border border-outline text-on-surface uppercase tracking-wider rounded hover:bg-surface-variant transition-colors"
             href="#contact"
           >
-            Get in Touch
+            {t('hero.btnContact')}
           </a>
         </div>
       </div>

@@ -1,36 +1,17 @@
 import React from 'react';
 import mrJohnImg from '../assets/john/dashboard.png';
+import majdyImg from '../assets/majdy/image1.png';
+import { useTranslation } from 'react-i18next';
 
 const ProjectsSection: React.FC = () => {
+  const { t } = useTranslation();
+
   return (
     <section className="max-w-container-max mx-auto px-margin-mobile md:px-gutter py-12 relative" id="projects">
       <div className="absolute left-0 top-0 w-full h-px bg-white/5"></div>
-      <h2 className="font-headline-lg text-headline-lg mb-12 text-on-surface">Selected Works</h2>
+      <h2 className="font-headline-lg text-headline-lg mb-12 text-on-surface">{t('projects.title')}</h2>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-        {/* Project 1 */}
-        <div className="bg-surface-container/50 border border-white/5 rounded-[1.5rem] hover:bg-surface-container hover:border-white/10 transition-all duration-500 flex flex-col h-full group">
-          <div className="p-4 w-full h-[280px]">
-            <img
-              className="w-full h-full object-cover rounded-xl opacity-80 group-hover:opacity-100 transition-opacity duration-500"
-              alt="A vibrant, gamified web application dashboard interface showing rewards and progress bars."
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEAWfbGXwU7FThGF3caCCwFc3gKZWKU6oNi-HTHOuyiHQm1_gwuHz9op1zfhLyw-_iCXCSkxlu6y1uhbpSu5HOWhu_46hPnCywtQLYayh7xx8NHTEraFd9qiVT-c4rTqxj8RDNf9FZPPH9VOyeWQA7s3tWFuKt3e_AGk_xcE7IMCdvYQDRIVewj0ucgwwiQORO8kYYjK5Atg75qcILPxyxXdPivREH7Di9_bSms3Uh3rGA8C9QvFUPEw"
-            />
-          </div>
-          
-          <div className="px-6 pb-8 flex flex-col flex-grow">
-            <h3 className="text-2xl font-bold font-headline-lg text-primary mb-3">Quest-Hub</h3>
-            
-            <p className="font-body-md text-on-surface-variant mb-6 flex-grow">
-              Gamified rewards platform. Built with Node.js for high-concurrency interactions.
-            </p>
-            
-            <div className="font-label-md text-primary font-medium flex items-center gap-1 group-hover:gap-2 transition-all mt-auto cursor-pointer">
-              View Project <span className="material-symbols-outlined text-[18px]">chevron_right</span>
-            </div>
-          </div>
-        </div>
-
-        {/* Project 2 */}
+        {/* Project 2 - Golden House */}
         <div className="bg-surface-container/50 border border-white/5 rounded-[1.5rem] hover:bg-surface-container hover:border-white/10 transition-all duration-500 flex flex-col h-full group">
           <div className="p-4 w-full h-[280px]">
             <img
@@ -41,19 +22,19 @@ const ProjectsSection: React.FC = () => {
           </div>
           
           <div className="px-6 pb-8 flex flex-col flex-grow">
-            <h3 className="text-2xl font-bold font-headline-lg text-primary mb-3">Golden House FMS</h3>
+            <h3 className="text-2xl font-bold font-headline-lg text-primary mb-3">{t('projects.items.p2.title')}</h3>
             
             <p className="font-body-md text-on-surface-variant mb-6 flex-grow">
-              Comprehensive ERP and management dashboard. Focused on clean data visualization.
+              {t('projects.items.p2.desc')}
             </p>
             
-            <div className="font-label-md text-primary font-medium flex items-center gap-1 group-hover:gap-2 transition-all mt-auto cursor-pointer">
-              View Project <span className="material-symbols-outlined text-[18px]">chevron_right</span>
-            </div>
+            <a href="#case-studies" className="font-label-md text-primary font-medium flex items-center gap-1 group-hover:gap-2 transition-all mt-auto cursor-pointer">
+              {t('projects.viewProject')} <span className="material-symbols-outlined text-[18px] rtl:rotate-180">chevron_right</span>
+            </a>
           </div>
         </div>
 
-        {/* Project 3 */}
+        {/* Project 3 - Mr. John */}
         <div className="bg-surface-container/50 border border-white/5 rounded-[1.5rem] hover:bg-surface-container hover:border-white/10 transition-all duration-500 flex flex-col h-full group">
           <div className="p-4 w-full h-[280px]">
             <img
@@ -64,19 +45,42 @@ const ProjectsSection: React.FC = () => {
           </div>
           
           <div className="px-6 pb-8 flex flex-col flex-grow">
-            <h3 className="text-2xl font-bold font-headline-lg text-primary mb-3">Mr. John</h3>
+            <h3 className="text-2xl font-bold font-headline-lg text-primary mb-3">{t('projects.items.p3.title')}</h3>
             
             <p className="font-body-md text-on-surface-variant mb-6 flex-grow">
-              Industrial ERP &amp; B2B Mobile App. Real-time metrics and complex state management.
+              {t('projects.items.p3.desc')}
             </p>
             
-            <div className="font-label-md text-primary font-medium flex items-center gap-1 group-hover:gap-2 transition-all mt-auto cursor-pointer">
-              View Project <span className="material-symbols-outlined text-[18px]">chevron_right</span>
-            </div>
+            <a href="#cs-john" className="font-label-md text-primary font-medium flex items-center gap-1 group-hover:gap-2 transition-all mt-auto cursor-pointer">
+              {t('projects.viewProject')} <span className="material-symbols-outlined text-[18px] rtl:rotate-180">chevron_right</span>
+            </a>
           </div>
         </div>
 
-        {/* Project 4 */}
+        {/* Project 1 - Abu Majdi */}
+        <div className="bg-surface-container/50 border border-white/5 rounded-[1.5rem] hover:bg-surface-container hover:border-white/10 transition-all duration-500 flex flex-col h-full group">
+          <div className="p-4 w-full h-[280px]">
+            <img
+              className="w-full h-full object-cover rounded-xl opacity-80 group-hover:opacity-100 transition-opacity duration-500"
+              alt="Abu Majdi Hardware & Tools ERP dashboard interface."
+              src={majdyImg}
+            />
+          </div>
+          
+          <div className="px-6 pb-8 flex flex-col flex-grow">
+            <h3 className="text-2xl font-bold font-headline-lg text-primary mb-3">{t('projects.items.p1.title')}</h3>
+            
+            <p className="font-body-md text-on-surface-variant mb-6 flex-grow">
+              {t('projects.items.p1.desc')}
+            </p>
+            
+            <a href="#cs-majdy" className="font-label-md text-primary font-medium flex items-center gap-1 group-hover:gap-2 transition-all mt-auto cursor-pointer">
+              {t('projects.viewProject')} <span className="material-symbols-outlined text-[18px] rtl:rotate-180">chevron_right</span>
+            </a>
+          </div>
+        </div>
+
+        {/* Project 4 - Mutayyam Store */}
         <div className="bg-surface-container/50 border border-white/5 rounded-[1.5rem] hover:bg-surface-container hover:border-white/10 transition-all duration-500 flex flex-col h-full group">
           <div className="p-4 w-full h-[280px]">
             <img
@@ -87,14 +91,14 @@ const ProjectsSection: React.FC = () => {
           </div>
           
           <div className="px-6 pb-8 flex flex-col flex-grow">
-            <h3 className="text-2xl font-bold font-headline-lg text-primary mb-3">Mutayyam Store</h3>
+            <h3 className="text-2xl font-bold font-headline-lg text-primary mb-3">{t('projects.items.p4.title')}</h3>
             
             <p className="font-body-md text-on-surface-variant mb-6 flex-grow">
-              Premium streetwear e-commerce platform. Sleek UI merging fashion with modern tech.
+              {t('projects.items.p4.desc')}
             </p>
             
             <div className="font-label-md text-primary font-medium flex items-center gap-1 group-hover:gap-2 transition-all mt-auto cursor-pointer">
-              View Project <span className="material-symbols-outlined text-[18px]">chevron_right</span>
+              {t('projects.viewProject')} <span className="material-symbols-outlined text-[18px] rtl:rotate-180">chevron_right</span>
             </div>
           </div>
         </div>

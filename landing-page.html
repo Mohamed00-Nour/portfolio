@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en" style=""><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "primary-fixed-dim": "#d2bbff",
+                "on-secondary": "#2d2a5b",
+                "inverse-primary": "#732ee4",
+                "surface-container-lowest": "#010f1f",
+                "surface-container-high": "#1c2b3c",
+                "on-primary-fixed-variant": "#5a00c6",
+                "on-secondary-fixed": "#181445",
+                "surface-container-highest": "#273647",
+                "tertiary-fixed": "#dae2fd",
+                "on-tertiary-fixed": "#131b2e",
+                "surface-dim": "#051424",
+                "surface": "#051424",
+                "secondary": "#c4c1fb",
+                "error-container": "#93000a",
+                "tertiary-container": "#5e667d",
+                "outline": "#958da1",
+                "tertiary-fixed-dim": "#bec6e0",
+                "on-surface-variant": "#ccc3d8",
+                "on-error-container": "#ffdad6",
+                "on-secondary-fixed-variant": "#444173",
+                "tertiary": "#bec6e0",
+                "surface-bright": "#2c3a4c",
+                "on-tertiary-container": "#dee5ff",
+                "outline-variant": "#4a4455",
+                "on-surface": "#d4e4fa",
+                "surface-variant": "#273647",
+                "surface-container-low": "#0d1c2d",
+                "on-secondary-container": "#b3afe9",
+                "on-error": "#690005",
+                "on-tertiary-fixed-variant": "#3f465c",
+                "primary-fixed": "#eaddff",
+                "on-background": "#d4e4fa",
+                "on-primary-fixed": "#25005a",
+                "surface-container": "#122131",
+                "error": "#ffb4ab",
+                "on-primary": "#3f008e",
+                "surface-tint": "#d2bbff",
+                "on-tertiary": "#283044",
+                "secondary-container": "#444173",
+                "secondary-fixed-dim": "#c4c1fb",
+                "background": "#051424",
+                "on-primary-container": "#ede0ff",
+                "inverse-surface": "#d4e4fa",
+                "primary-container": "#7c3aed",
+                "secondary-fixed": "#e3dfff",
+                "primary": "#d2bbff",
+                "inverse-on-surface": "#233143"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+        },
+        "spacing": {
+                "margin-desktop": "40px",
+                "base-unit": "4px",
+                "margin-mobile": "16px",
+                "container-max-width": "1280px",
+                "gutter": "24px"
+        },
+        "fontFamily": {
+                "label-md": [
+                        "JetBrains Mono"
+                ],
+                "body-sm": [
+                        "Geist"
+                ],
+                "headline-lg-mobile": [
+                        "Geist"
+                ],
+                "body-md": [
+                        "Geist"
+                ],
+                "headline-lg": [
+                        "Geist"
+                ],
+                "headline-xl": [
+                        "Geist"
+                ]
+        },
+        "fontSize": {
+                "label-md": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "500"
+                        }
+                ],
+                "body-sm": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "28px",
+                        {
+                                "lineHeight": "36px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-xl": [
+                        "48px",
+                        {
+                                "lineHeight": "56px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script></head><body class="bg-background text-on-background font-body-md min-h-screen relative overflow-x-hidden wireframe-bg">
+<!-- Ambient Glow -->
+<div class="fixed top-0 left-0 w-full h-full pointer-events-none z-0 overflow-hidden">
+<div class="absolute top-[-20%] left-[-10%] w-[50%] h-[50%] rounded-full bg-primary/5 blur-[120px]"></div>
+<div class="absolute bottom-[-20%] right-[-10%] w-[50%] h-[50%] rounded-full bg-secondary/5 blur-[120px]"></div>
+</div>
+<!-- Navigation Bar: TopNavBar -->
+<nav class="fixed top-0 w-full z-50 backdrop-blur-lg bg-surface/80 dark:bg-surface/80 border-b border-white/5 h-20">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter flex justify-between items-center h-full">
+<div class="flex items-center gap-4">
+<img alt="Mohamed Noor Logo" class="h-10 md:h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLuyTT7VJGyh3mIIJa9VeflrXC7J8QLIpWuibnre7zwvIM3I1d0doIluutK8uKSRdQe-A1gWIMy4CwnNi7OXAev-jvqt5LTc42RJ0dNeg38CloARhQ7dLiObf2L0_TXDp6phGTw6aaaJuqv1aVMRh3iP3sXPYZVQ7KLePNNDaqUifJrHyz9koQ51EfIsP5YA82UqyIkyEMeS4aRa8udyNRR3flS-CJr9CsgFctdJRaVXcDMtl4jOW6gf-40X"/>
+</div>
+<ul class="hidden md:flex gap-8">
+<li class=""><a class="font-body-md text-body-md uppercase tracking-wider text-primary font-bold border-b border-primary pb-1 hover:text-primary transition-all duration-300" href="#about">About</a></li>
+<li class=""><a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#tech">Tech</a></li>
+<li class=""><a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#projects">Projects</a></li>
+<li class=""><a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#case-studies">Case Studies</a></li>
+<li class=""><a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#contact">Contact</a></li>
+</ul>
+<a class="font-label-md text-label-md uppercase tracking-wider px-6 py-3 border border-primary text-primary hover:bg-primary/10 rounded hidden md:inline-block" href="#">Resume</a>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main class="relative z-10 pt-32 pb-section-gap">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-gutter min-h-[80vh] flex flex-col md:flex-row items-center gap-16 py-section-gap" id="about">
+<div class="flex-1 space-y-8">
+<h1 class="font-headline-lg-mobile md:font-headline-xl text-headline-lg-mobile md:text-headline-xl text-on-surface">
+                    Mohamed Noor: Engineering <span class="text-primary">Robust Systems</span> &amp; Crafting <span class="text-primary">Premium Brands</span>.
+                </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+                    Specialized in backend infrastructure, cloud orchestration, cross-platform mobile applications, and high-fidelity graphic design. Bridging the gap between complex DevOps and compelling user experiences.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<a class="font-label-md text-label-md px-8 py-4 bg-primary text-background uppercase tracking-wider rounded hover:bg-primary/90 transition-colors duration-300" href="#projects">View Projects</a>
+<a class="font-label-md text-label-md px-8 py-4 border border-outline text-on-surface uppercase tracking-wider rounded hover:bg-surface-variant transition-colors" href="#contact">Get in Touch</a>
+</div>
+</div>
+<div class="flex-1 relative w-full aspect-square md:max-w-md">
+<div class="absolute inset-0 border border-white/5 rounded-full border-dashed animate-[spin_60s_linear_infinite]"></div>
+<div class="absolute inset-4 border border-primary/20 rounded-full border-dashed animate-[spin_40s_linear_infinite_reverse]"></div>
+<div class="absolute inset-8 rounded-full overflow-hidden bg-surface-container p-2">
+<img class="w-full h-full object-cover rounded-full grayscale hover:grayscale-0 transition-all duration-700" data-alt="A professional portrait of a tech expert in a modern, dimly lit server room or futuristic office environment. High-key soft white lighting highlighting the subject, creating a bright, modern light-mode aesthetic against a deep black background with subtle electric purple and cyan tech accents. The mood is confident and sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg0NCmZSHNXIescUiJBPmSDt6tKnmq4cYQ8PfBwnNzVpV6d31i64256mObjtxZ-Z2yhK-tsmpbR9FuuqN-LDwdt3bi19RAdau0bxloUlYUndAuRywIECC6A6i1OGzBkkwJAGE9HKYpaXPzPWaidG1-jGkZoNBe9akBvTJ2P_HbQKK66QbhFLb0fjmXo4IsSAFZ6rpPB5E3xINCdaQYu487LLDI94ELzGN7J7ywU_C2EwA3z5kM65N4rw"/>
+</div>
+</div>
+</section>
+<!-- Tech Stack Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-gutter py-12 relative" id="tech">
+<div class="absolute left-0 top-0 w-full h-px bg-white/5"></div>
+<h2 class="font-headline-lg text-headline-lg mb-12 text-on-surface">Technologies</h2>
+<div class="flex flex-wrap gap-4">
+<span class="font-label-md text-label-md px-4 py-2 rounded border border-outline-variant bg-surface-container text-on-surface">Node.js</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded border border-outline-variant bg-surface-container text-on-surface">Express</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded border border-outline-variant bg-surface-container text-on-surface">MongoDB</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded border border-outline-variant bg-surface-container text-on-surface">Python</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded border border-outline-variant bg-surface-container text-on-surface">Flutter</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded border border-outline-variant bg-surface-container text-on-surface">Firebase</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded border border-outline-variant bg-surface-container text-on-surface">Docker</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded border border-outline-variant bg-surface-container text-on-surface">GCP</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded border border-outline-variant bg-surface-container text-on-surface">Nginx</span>
+</div>
+</section>
+<!-- Featured Projects -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-gutter py-12 relative" id="projects">
+<div class="absolute left-0 top-0 w-full h-px bg-white/5"></div>
+<h2 class="font-headline-lg text-headline-lg mb-12 text-on-surface">Selected Works</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Project 1 -->
+<div class="bg-surface-container p-8 rounded-lg hover:bg-surface-container-high transition-all duration-500 group cursor-pointer flex flex-col h-full border border-white/5">
+<div class="w-full h-48 mb-6 overflow-hidden rounded bg-surface-container-highest relative">
+<img class="w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity duration-500" data-alt="A vibrant, gamified web application dashboard interface showing rewards and progress bars. The UI features bright, energetic colors like neon green and pink over a dark background. The aesthetic is modern, playful, and highly interactive." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEAWfbGXwU7FThGF3caCCwFc3gKZWKU6oNi-HTHOuyiHQm1_gwuHz9op1zfhLyw-_iCXCSkxlu6y1uhbpSu5HOWhu_46hPnCywtQLYayh7xx8NHTEraFd9qiVT-c4rTqxj8RDNf9FZPPH9VOyeWQA7s3tWFuKt3e_AGk_xcE7IMCdvYQDRIVewj0ucgwwiQORO8kYYjK5Atg75qcILPxyxXdPivREH7Di9_bSms3Uh3rGA8C9QvFUPEw"/>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-primary mb-2">Quest-Hub</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow">Gamified rewards platform. Built with Node.js for high-concurrency interactions.</p>
+<div class="flex gap-2 mt-auto">
+<span class="text-xs uppercase tracking-widest text-outline">Node.js</span>
+<span class="text-xs uppercase tracking-widest text-outline">Web App</span>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="bg-surface-container p-8 rounded-lg hover:bg-surface-container-high transition-all duration-500 group cursor-pointer flex flex-col h-full border border-white/5">
+<div class="w-full h-48 mb-6 overflow-hidden rounded bg-surface-container-highest relative">
+<img class="w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity duration-500" data-alt="A clean, enterprise-grade ERP dashboard interface. The UI relies on a sophisticated palette of deep blacks and pristine whites, punctuated by intense accents of vibrant blue. Data charts, tables, and clean typographic hierarchy. The aesthetic is precise, corporate, and trustworthy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx31qQkKxXxhOAFF6pvlaT0NvdqtZVil6UITL78o7F3zGRADN2KCWoQ3BR3OAuYPnN5-XubyB3vSDkA0CrW-6JZggvSL1Iy3FP8Ct2c5LuOMHaeJRmBKPsZP-NWLefg4kEtDNWYKZCAztGGxQ58cvnoHsD6enE3GKJnzF7nHuyyuvQtuDiABCfoZ1HJ_f1Ms0-cBsBqZEJSs490psnEECSAh6WX5mcXabu1ygV4y-dCeyzCE96b8EoSA"/>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-primary mb-2">Golden House FMS</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow">Comprehensive ERP and management dashboard. Focused on clean data visualization.</p>
+<div class="flex gap-2 mt-auto">
+<span class="text-xs uppercase tracking-widest text-outline">ERP</span>
+<span class="text-xs uppercase tracking-widest text-outline">Dashboard</span>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="bg-surface-container p-8 rounded-lg hover:bg-surface-container-high transition-all duration-500 group cursor-pointer flex flex-col h-full border border-white/5">
+<div class="w-full h-48 mb-6 overflow-hidden rounded bg-surface-container-highest relative">
+<img class="w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity duration-500" data-alt="A rugged, industrial-style B2B mobile application interface showing manufacturing metrics and logistics tracking. The design features a dark mode aesthetic with electric purple and cyan accents, utilizing wireframe-like structural elements. The mood is robust and technical." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbohJ25ACZ_Yx8I1DwAj6bv3tFEhZ-DoYw4pj3dz62TKWvJXuofIlqfuBkQYOG-qTXuRcZfAVsrUz4hJqGTU34HykZxgad9cLGxvk02lOfBgFQ_uquC9maGev5H0TlHNpN-F8rDQdQjwmWwE_a9r5ts-z9hxPjUwsaqIucHOhj8ED9CvMH3Y3OdLSKuctO7HvaKUYhspknO2dDpzSCKefF45bgXs7HdI_eWRNAke0LMdFjjuLLpCn29Q"/>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-primary mb-2">Mr. John</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow">Industrial ERP &amp; B2B Mobile App. Real-time metrics and complex state management.</p>
+<div class="flex gap-2 mt-auto">
+<span class="text-xs uppercase tracking-widest text-outline">B2B App</span>
+<span class="text-xs uppercase tracking-widest text-outline">Mobile UI</span>
+</div>
+</div>
+<!-- Project 4 -->
+<div class="bg-surface-container p-8 rounded-lg hover:bg-surface-container-high transition-all duration-500 group cursor-pointer flex flex-col h-full border border-white/5">
+<div class="w-full h-48 mb-6 overflow-hidden rounded bg-surface-container-highest relative">
+<img class="w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity duration-500" data-alt="A sleek, high-end streetwear e-commerce application interface. Minimalist layout with large lifestyle photography, elegant typography, and a dark, moody luxury aesthetic. Subtle glassmorphism overlays and pristine white text over deep black backgrounds." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk0IsyvOEBucRxwgMD-zZThJ2lkxVF2zICecXiuchFmyWSlszHwb8__eXA7FOaZK1iLO_YUwnu3fVRGB7I-iht__bhpkQQpC7-Zg5G3oGms66Vh21_fJul-ZKxuW-nT0sInK0bjbzYbbWUL32QCq6Gfl7uYys8eJSlidoAvoUDggQpUdxSYcLtWp5xNYAZ0oTnCwJShRbr2L_PWyTip38Dv_pQY9WTWyY4s3FQjdHSF9RzRY-xamuM2A"/>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-primary mb-2">Mutayyam Store</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow">Premium streetwear e-commerce platform. Sleek UI merging fashion with modern tech.</p>
+<div class="flex gap-2 mt-auto">
+<span class="text-xs uppercase tracking-widest text-outline">E-commerce</span>
+<span class="text-xs uppercase tracking-widest text-outline">Branding</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Case Study Section -->
+<section class="py-12 relative bg-surface-container-low border-y border-white/5" id="case-studies">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<span class="font-label-md text-label-md uppercase tracking-widest text-secondary block mb-4">Deep Dive</span>
+<h2 class="font-headline-lg-mobile md:font-headline-xl text-headline-lg-mobile md:text-headline-xl text-on-surface mb-12">
+                    Case Study: Mr. John
+                    <span class="block font-headline-lg text-headline-lg text-on-surface-variant font-normal mt-4">Integrated Plastic Manufacturing ERP &amp; B2B Commerce System</span>
+</h2>
+<div class="space-y-16">
+<!-- ERP Admin Grid -->
+<div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-8 border-b border-white/10 pb-4">ERP Admin Architecture</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container p-6 rounded border-t-2 border-primary">
+<span class="material-symbols-outlined text-primary mb-4 text-3xl">precision_manufacturing</span>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface mb-2">Production</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-sm">Real-time tracking of manufacturing lines and raw material consumption.</p>
+</div>
+<div class="bg-surface-container p-6 rounded border-t-2 border-secondary">
+<span class="material-symbols-outlined text-secondary mb-4 text-3xl">recycling</span>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface mb-2">Recycling (Kharaza)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-sm">Closed-loop waste management and regrind inventory integration.</p>
+</div>
+<div class="bg-surface-container p-6 rounded border-t-2 border-tertiary">
+<span class="material-symbols-outlined text-tertiary mb-4 text-3xl">account_balance</span>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface mb-2">Financial ERP</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-sm">Automated ledger entries, invoicing, and cross-department cost analysis.</p>
+</div>
+</div>
+</div>
+<!-- Client App Grid -->
+<div class="">
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-8 border-b border-white/10 pb-4">Client App Ecosystem</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container p-6 rounded border border-white/5">
+<span class="material-symbols-outlined text-on-surface mb-4 text-3xl">shopping_cart</span>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface mb-2">B2B Ordering</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-sm">Streamlined wholesale catalog with bulk pricing tiers and tracking.</p>
+</div>
+<div class="bg-surface-container p-6 rounded border border-white/5">
+<span class="material-symbols-outlined text-on-surface mb-4 text-3xl">account_balance_wallet</span>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface mb-2">Digital Wallet</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-sm">Secure ledger for B2B credits, payments, and transaction history.</p>
+</div>
+<div class="bg-surface-container p-6 rounded border border-white/5">
+<span class="material-symbols-outlined text-on-surface mb-4 text-3xl">workspace_premium</span>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface mb-2">Loyalty Tiers</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-sm">Automated progression from Bronze to Platinum based on volume.</p>
+</div>
+</div>
+</div>
+<!-- Tech Architecture Callout -->
+<div class="bg-primary/5 p-8 rounded-lg border border-primary/20">
+<h3 class="font-label-md text-label-md text-primary uppercase tracking-widest mb-6">Technical Implementation</h3>
+<div class="flex flex-wrap gap-4">
+<span class="font-label-md text-label-md px-4 py-2 rounded bg-surface-container text-on-surface">Clean Architecture</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded bg-surface-container text-on-surface">Repository Pattern</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded bg-surface-container text-on-surface">FCM (Push)</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded bg-surface-container text-on-surface">Dynamic Localization</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Case Study: Golden House Section -->
+<section class="py-12 relative border-y border-white/5">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary block mb-4">Enterprise Implementation</span>
+<h2 class="font-headline-lg-mobile md:font-headline-xl text-headline-lg-mobile md:text-headline-xl text-on-surface mb-8">
+    Case Study: Golden House
+    <span class="block font-headline-lg text-headline-lg text-on-surface-variant font-normal mt-4">Modernizing Factory Operations: From Paper-Based to Cloud-Based</span>
+</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl mb-16">
+    A complete digital transformation of manufacturing workflows. Replacing manual, paper-driven processes with a comprehensive, real-time cloud ERP and Manufacturing Execution System (MES).
+</p>
+<!-- 4 Core Modules Grid -->
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-8 border-b border-white/10 pb-4">Core Functional Modules</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+<div class="bg-surface-container p-6 rounded border-t-2 border-primary hover:bg-surface-container-high transition-colors border-x border-b border-white/5">
+<span class="material-symbols-outlined text-primary mb-4 text-3xl">inventory_2</span>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface mb-2">Warehouse &amp; Inventory</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-sm">Comprehensive stock management, material tracking, and automated reorder alerts.</p>
+</div>
+<div class="bg-surface-container p-6 rounded border-t-2 border-secondary hover:bg-surface-container-high transition-colors border-x border-b border-white/5">
+<span class="material-symbols-outlined text-secondary mb-4 text-3xl">factory</span>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface mb-2">Factory Floor MES</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-sm">Real-time production monitoring with dedicated sub-modules for Injection and Pipe lines.</p>
+</div>
+<div class="bg-surface-container p-6 rounded border-t-2 border-tertiary hover:bg-surface-container-high transition-colors border-x border-b border-white/5">
+<span class="material-symbols-outlined text-tertiary mb-4 text-3xl">account_balance</span>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface mb-2">Financial Accounting</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-sm">Integrated general ledger, cost accounting, and automated financial reporting.</p>
+</div>
+<div class="bg-surface-container p-6 rounded border-t-2 border-outline hover:bg-surface-container-high transition-colors border-x border-b border-white/5">
+<span class="material-symbols-outlined text-outline mb-4 text-3xl">admin_panel_settings</span>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface mb-2">HR &amp; Security</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-sm">Personnel management, role-based access control, and facility security logging.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+<!-- Technical Architecture -->
+<div class="bg-primary/5 p-8 rounded-lg border border-primary/20 flex flex-col justify-center">
+<h3 class="font-label-md text-label-md text-primary uppercase tracking-widest mb-6">Technical Architecture</h3>
+<div class="flex flex-wrap gap-4 mb-6">
+<span class="font-label-md text-label-md px-4 py-2 rounded bg-surface-container text-on-surface border border-white/5">Flutter</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded bg-surface-container text-on-surface border border-white/5">Firebase</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded bg-surface-container text-on-surface border border-white/5">BLoC Pattern</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded bg-surface-container text-on-surface border border-white/5">Responsive UI</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Built for cross-platform deployment ensuring a seamless experience across desktop administration panels and mobile floor-manager devices.</p>
+</div>
+<!-- Dual-Language Support -->
+<div class="bg-surface-container p-8 rounded-lg border border-white/5">
+<h3 class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-6">Dual-Language Support</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">Native Arabic and English localization supporting complex regional manufacturing terminologies.</p>
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between border-b border-white/5 pb-3">
+<span class="font-body-md text-body-md text-on-surface">Goods Issue Note</span>
+<span class="font-body-md text-body-md text-primary font-bold text-right" dir="rtl">إذن خروج بضاعة</span>
+</div>
+<div class="flex items-center justify-between border-b border-white/5 pb-3">
+<span class="font-body-md text-body-md text-on-surface">Third-party Operations</span>
+<span class="font-body-md text-body-md text-primary font-bold text-right" dir="rtl">التشغيل لدى الغير</span>
+</div>
+<div class="flex items-center justify-between pb-1">
+<span class="font-body-md text-body-md text-on-surface">Employee Housing</span>
+<span class="font-body-md text-body-md text-primary font-bold text-right" dir="rtl">شقق العاملين</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mb-16"><h3 class="font-headline-lg text-headline-lg text-on-surface mb-8 border-b border-white/10 pb-4">Interface Showcase</h3><div class="grid grid-cols-2 md:grid-cols-4 gap-6"><div class="aspect-[9/19] rounded-xl overflow-hidden border border-white/10 bg-surface-container shadow-2xl transition-all duration-500 hover:scale-[1.02] hover:border-primary/30"><img alt="Golden House Dashboard" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChtdm99eDvfUzKfUCCYr96FtC0F3i3AXX5X2oeBd_KIne_a-NTeiYZKGjcHG3ZB5iy9ZlfafN5axSSjR6k_AMOKRVCmPVqw8f8Pd_DPaYNERTLZCnANF9v0jpK3Ho0Z-6c2g9qxPB2pEV6vEYCHxjNHSKN6gR6bq5IzFc3d9N3HlYIT3a4zWZyzQwGSIlsjRA_OsuPzQ4wIxlsnpQasihULc1SaX8vQtl-Pw5La_P2L-069WM-92h1YFmS1yZnWcYSH6A"/></div><div class="aspect-[9/19] rounded-xl overflow-hidden border border-white/10 bg-surface-container shadow-2xl transition-all duration-500 hover:scale-[1.02] hover:border-primary/30"><img alt="Raw Materials Tracking" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAC8IN3rC5Ga1IoMHM1IiIs3SXN71RJlBF2kbepQoVAhsoe1xoMsHwH_Y-k9XBluBOb4qwPH6Ni4AzNitBARoU7dLlkvUuDYLtUascjksXggJyWcjk7ugzY7aZJH2hA3wv2heij6kQXC174CYQXQVo_XKhDcIYrQFfQYCbk7Vv_TLhjO4bTu869XTP4m-_0NxoDYpPZJOZ2iVlhaHnjtIhopHRztd7dGsAyH-0h9tdpiZDcLzIwkUz_njONdxQ2bGQB438"/></div><div class="aspect-[9/19] rounded-xl overflow-hidden border border-white/10 bg-surface-container shadow-2xl transition-all duration-500 hover:scale-[1.02] hover:border-primary/30"><img alt="Comprehensive Reports" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtMPMehPINoN8Cx44MJCJjiuVnDO7fUbX6rmZE7LMT3MQ2pEjt-zIfxmJAkPa7rZfwkG1cRAHyRKSijJxXBZG8n-TzD0mr4LDcWE5S_7Z69g5O53Q9QE3h-ucINDf9Iva7PfkO6Ry4RE0JQA2mWj3WHE5_gH0FF-dYkMKG2Gk4O-YPvWFEWPZc7P1Lw4ZU7EHidmsFimWR9Slv232tJHWDJWdLluy3E8_RaWcb9KeBs59_SjOD46hVxYVe6qaIdDT_GzQ"/></div><div class="aspect-[9/19] rounded-xl overflow-hidden border border-white/10 bg-surface-container shadow-2xl transition-all duration-500 hover:scale-[1.02] hover:border-primary/30"><img alt="Production Monitoring" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuMqF9RciTsXDLMHtIA_qKsJNz9hNkIR0QPCmeGMbK3YH-OV5kCLRfQzR_C4_BBFANZewMn7ZnQftBRMHpvG1vNeifTzJ02U-uj0ecoRMd89FNjNxSdLL52QU8D2xc9rmpYKSUsX4bYg15P1AvnjcE1i8zoS0h8RmP00Zf5BoKJvY1HS8-dI-7lw9OKqzLVlOh9Faw8dtEptYNXUFlzSM-YPrIQAKxUZKuCP2f8FBbstjbBkA2WswpC8qEXb8E1HPadw7uKmERXhJk"/></div></div></div></div>
+</section>
+<!-- Case Study: Abu Majdi Hardware & Tools -->
+<section class="py-12 relative bg-surface-container-low border-y border-white/5">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary block mb-4">Retail Transformation</span>
+<h2 class="font-headline-lg-mobile md:font-headline-xl text-headline-lg-mobile md:text-headline-xl text-on-surface mb-8">
+    Case Study: Abu Majdi Hardware &amp; Tools
+    <span class="block font-headline-lg text-headline-lg text-on-surface-variant font-normal mt-4">Comprehensive ERP, POS, and Inventory Management System</span>
+</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl mb-16">
+    Modernizing hardware retail with a unified Flutter &amp; Firebase dashboard. Streamlining sales, inventory auditing, and financial reporting across multiple departments.
+</p><div class="mb-16"><h3 class="font-headline-lg text-headline-lg text-on-surface mb-8 border-b border-white/10 pb-4">Interface Showcase</h3><div class="grid grid-cols-2 md:grid-cols-4 gap-8"><div class="aspect-[9/19] rounded-xl overflow-hidden border border-white/10 bg-surface-container shadow-2xl transition-all duration-500 hover:scale-105"><img alt="Customer Report" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLv0txeZD7MCVq_d8L9p6MFoGCvqte_aCg3JSJr3_NBDN6WB_SGN6y0kcot5b6TMNGbjtLUDzZc7Y-V7i_3bt8EJFC91peA6lVXQSbQQmEjGavKqQv6eAfloGZWPRJqMDEye17xovnVX7_gblirUhH7KIPGO5cM-sjfDBIchEhUYHLKtjEbYlucjGPo9A4gALGc04ojKazureH3-AHT4C8XwsjH3Lca-yO6hNxsNqoQ6hMn6vPZTxkedOZB6Dp3xHyl1GJlvOXoxaBk"/></div><div class="aspect-[9/19] rounded-xl overflow-hidden border border-white/10 bg-surface-container shadow-2xl transition-all duration-500 hover:scale-105"><img alt="Reports Setup" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvSjcSLTIUwyXlLJl4W3gPvb5ObJf6uNv7MQ7UA43mI1XVkR0MiHMRPBPmJa_yAIJyP8mHTP2xK7Zs0J_Ln6g66jr7EIz_DBn9uc0pR-YYmFuUfKRJjd0fouxOoqYDA-og_cnjTm0xJGHM5f4IvtDD1G6s_hIf_K248Ija60UVgW9tfCNHgr6Gk8piLygSCJQtTAWHKGRu1Ag-ZfdY5Icln4j8di3UBVq3GFNOpFZn0Rp8TGqRoqwwaB7xd1DzuhZfvFEUPaMhieA"/></div><div class="aspect-[9/19] rounded-xl overflow-hidden border border-white/10 bg-surface-container shadow-2xl transition-all duration-500 hover:scale-105"><img alt="Reports Menu" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLud2InYSAokh--3CcY3tJMQT6CAX6GEpTZRLf7i3-abGfsji9imZBSYJY_kYndReplarIPst5FUm45yfHzBHfEOxdFTSR3beCr3a7Leq2fnvQiglxX8QiTskuj5KfuxkIwjNsbtV6oZBFfEEbrEkoqAW1nMWOTEOlH-vvct2i5gkgqezrucyXw613WuIchbas7J1F9_RJZt82917AUptDKHwflrdOjpOkt7vER1qlUHg5d5HABKF0d-axSrqaeWLX227a7ihnruuw"/></div><div class="aspect-[9/19] rounded-xl overflow-hidden border border-white/10 bg-surface-container shadow-2xl transition-all duration-500 hover:scale-105"><img alt="Main Dashboard" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuiproyoCormPNzCXzx_Ydv2rynC1WAXPFzif-Iz1hPZKwcet8zv9cX7oVvCSbyguP7flxBgPrGiVktp326-nwQsHZtJh0LLzwzn3kmeI8jUHNEFhsY0O5cjBCk2I9xr8w6jVakd-E2fhrB0g60BEb3DIg_RkDKxQhBX6BU7UhegV3QIDw099GhuBfIKJLTT0vHkF30Sh_6w2rAadkEQXpdS6Duc3-5oYh343taY1Q2d3ech1bU1TfKhOFsNmhgorts1lUFZBcXWs4"/></div></div></div>
+<!-- 3 Core Modules Grid -->
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-8 border-b border-white/10 pb-4">Core Functional Modules</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+<div class="bg-surface-container p-6 rounded border-t-2 border-primary hover:bg-surface-container-high transition-colors border-x border-b border-white/5">
+<span class="material-symbols-outlined text-primary mb-4 text-3xl">inventory</span>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface mb-2">Advanced Inventory</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-sm">Department-based auditing, 3-tier pricing, and stock alerts.</p>
+</div>
+<div class="bg-surface-container p-6 rounded border-t-2 border-secondary hover:bg-surface-container-high transition-colors border-x border-b border-white/5">
+<span class="material-symbols-outlined text-secondary mb-4 text-3xl">point_of_sale</span>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface mb-2">Sales &amp; Return Engine</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-sm">Real-time invoice processing and inventory sync.</p>
+</div>
+<div class="bg-surface-container p-6 rounded border-t-2 border-tertiary hover:bg-surface-container-high transition-colors border-x border-b border-white/5">
+<span class="material-symbols-outlined text-tertiary mb-4 text-3xl">account_balance_wallet</span>
+<h4 class="font-body-md text-body-md font-semibold text-on-surface mb-2">Financial &amp; HR</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-sm">Cash register monitoring, expense tracking, and employee advances.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+<!-- Technical Architecture -->
+<div class="bg-primary/5 p-8 rounded-lg border border-primary/20 flex flex-col justify-center">
+<h3 class="font-label-md text-label-md text-primary uppercase tracking-widest mb-6">Technical Architecture</h3>
+<div class="flex flex-wrap gap-4 mb-6">
+<span class="font-label-md text-label-md px-4 py-2 rounded bg-surface-container text-on-surface border border-white/5">Flutter</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded bg-surface-container text-on-surface border border-white/5">Firebase</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded bg-surface-container text-on-surface border border-white/5">Bluetooth Thermal Printing (ESC/POS)</span>
+<span class="font-label-md text-label-md px-4 py-2 rounded bg-surface-container text-on-surface border border-white/5">Offline-First Synchronization</span>
+</div>
+</div>
+<!-- Dual-Language Support -->
+<div class="bg-surface-container p-8 rounded-lg border border-white/5">
+<h3 class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-6">Dual-Language Support</h3>
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between border-b border-white/5 pb-3">
+<span class="font-body-md text-body-md text-on-surface">Goods Exit</span>
+<span class="font-body-md text-body-md text-primary font-bold text-right" dir="rtl">أذونات خروج البضاعة</span>
+</div>
+<div class="flex items-center justify-between border-b border-white/5 pb-3">
+<span class="font-body-md text-body-md text-on-surface">Return Invoices</span>
+<span class="font-body-md text-body-md text-primary font-bold text-right" dir="rtl">فواتير المرتجع</span>
+</div>
+<div class="flex items-center justify-between pb-1">
+<span class="font-body-md text-body-md text-on-surface">Account Statements</span>
+<span class="font-body-md text-body-md text-primary font-bold text-right" dir="rtl">كشف حساب</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest text-primary font-body-md text-body-md w-full py-12 border-t border-white/5 relative z-10" id="contact">
+</footer>
+</body></html>

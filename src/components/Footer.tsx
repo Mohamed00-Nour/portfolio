@@ -1,14 +1,17 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const Footer: React.FC = () => {
+  const { t } = useTranslation();
+
   return (
     <footer
       className="bg-surface-container-lowest text-on-surface-variant font-body-md text-body-md w-full py-12 border-t border-white/5 relative z-10"
       id="contact"
     >
       <div className="max-w-container-max mx-auto px-margin-mobile md:px-gutter flex flex-col md:flex-row items-center justify-between gap-6">
-        <div className="text-center md:text-left">
-          <p>&copy; {new Date().getFullYear()} Mohamed Noor. All rights reserved.</p>
+        <div className="text-center md:text-start">
+          <p>{t('footer.copyright', { year: new Date().getFullYear() })}</p>
         </div>
         
         <div className="flex items-center gap-6">
@@ -33,7 +36,7 @@ const Footer: React.FC = () => {
             </svg>
           </a>
           <a
-            href="mailto:contact@example.com"
+            href="mailto:mk3758131@gmail.com"
             className="hover:text-primary transition-colors duration-300 flex items-center justify-center w-10 h-10 rounded-full border border-white/10 hover:border-primary/50 bg-surface-container"
             aria-label="Email"
           >

@@ -1,0 +1,157 @@
+{
+  "nav": {
+    "about": "About",
+    "tech": "Tech",
+    "projects": "Projects",
+    "caseStudies": "Case Studies",
+    "contact": "Contact",
+    "resume": "Resume",
+    "toggleLang": "العربية"
+  },
+  "hero": {
+    "titlePart1": "Mohamed Noor:",
+    "titlePart2": "Engineering",
+    "titlePart3": "Robust Systems",
+    "titlePart4": "& Crafting",
+    "titlePart5": "Premium Brands.",
+    "description": "Specialized in backend infrastructure, cloud orchestration, cross-platform mobile applications, and high-fidelity graphic design. Bridging the gap between complex DevOps and compelling user experiences.",
+    "btnProjects": "View Projects",
+    "btnContact": "Get in Touch"
+  },
+  "tech": {
+    "title": "Technologies"
+  },
+  "projects": {
+    "title": "Selected Works",
+    "viewProject": "View Project",
+    "items": {
+      "p1": {
+        "title": "Abu Majdi Hardware",
+        "desc": "Comprehensive ERP, POS, and Inventory Management System."
+      },
+      "p2": {
+        "title": "Golden House Factory Management System",
+        "desc": "Comprehensive ERP and management dashboard. Focused on clean data visualization."
+      },
+      "p3": {
+        "title": "Mr. John",
+        "desc": "Industrial ERP & B2B Mobile App. Real-time metrics and complex state management."
+      },
+      "p4": {
+        "title": "Mutayyam Store",
+        "desc": "Premium streetwear e-commerce platform. Sleek UI merging fashion with modern tech."
+      }
+    }
+  },
+  "contact": {
+    "title1": "Ready to",
+    "title2": "Collaborate?",
+    "description": "Whether you need a robust backend infrastructure, a beautiful mobile app, or a complete digital product from scratch, I'm here to help bring your vision to life.",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "locationLabel": "Location",
+    "locationValue": "Remote / Available Worldwide",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "John Doe",
+      "email": "Email",
+      "emailPlaceholder": "john@example.com",
+      "message": "Message",
+      "messagePlaceholder": "Tell me about your project...",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "sent": "Message Sent!",
+      "error": "Failed to send. Please try again."
+    }
+  },
+  "footer": {
+    "copyright": "© {{year}} Mohamed Noor. All rights reserved."
+  },
+  "caseStudies": {
+    "deepDive": "Deep Dive",
+    "preview": "Mobile App Preview",
+    "coreModules": "Core Functional Modules",
+    "techArch": "Technical Architecture & Stack",
+    "techArchTitle": "Technical Architecture",
+    "dualLang": "Dual-Language Support",
+    "john": {
+      "title": "Mr. John (Manufacturing ERP & B2B Commerce)",
+      "subtitle": "Bridging raw industrial manufacturing with B2B wholesale commerce.",
+      "problemLabel": "The Problem:",
+      "problem": "Fragmented workflows, ambiguous cost calculations, and disorganized manual client relations lead to frequent errors, lost profits, and customer churn in the plastic bag manufacturing industry.",
+      "solutionLabel": "The Solution:",
+      "solution": "A unified, multi-platform ecosystem built with Flutter and Firebase that bridges raw industrial manufacturing with B2B wholesale commerce. It streamlines factory floor operations, automates costing metrics, and hosts a dedicated portal for retail shops to place orders and manage their balances.",
+      "admin": {
+        "title": "Admin & Factory Dashboard (ERP)",
+        "m1Title": "Production & Formulas",
+        "m1Desc": "Define formulas (Mixes), log production runs, track raw material input, and calculate technician/electricity costs.",
+        "m2Title": "Recycling (Kharaza)",
+        "m2Desc": "Record damaged inventory and run recycling jobs to convert waste back into raw materials.",
+        "m3Title": "Financial & Supplier ERP",
+        "m3Desc": "Track suppliers, account balances, and invoices. Automatically computes average cost of raw materials dynamically.",
+        "m4Title": "Inventory Control",
+        "m4Desc": "Granular tracking with automatic stock deductions upon order approval and low-stock alerts.",
+        "m5Title": "B2B Management",
+        "m5Desc": "Verify order fulfillment, approve/reject orders, and charge pre-paid shop wallets.",
+        "m6Title": "Marketing & Reports",
+        "m6Desc": "Generate detailed exports (PDF/Image) and send instant push notifications via FCM."
+      },
+      "client": {
+        "title": "Client / Shop App (B2B User Side)",
+        "m1Title": "B2B Self-Service Ordering",
+        "m1Desc": "A simplified shop interface where wholesale buyers browse products, check real-time stock levels, and place custom orders instantly.",
+        "m2Title": "Loyalty Tiers",
+        "m2Desc": "Gamified progression (Bronze, Silver, Gold, Platinum) tracking purchases to automatically award tier-based discounts (up to 15%) and free delivery.",
+        "m3Title": "Pre-paid Wallet",
+        "m3Desc": "Digital wallet showing live account balance, balance charges, purchases, and refunds.",
+        "m4Title": "Announcements Hub",
+        "m4Desc": "Immediate visibility into special offers, announcements, and discounts pushed directly by the factory managers."
+      },
+      "tech": "Built with Clean Architecture ensuring decoupling of UI, business logic, and data sources. Features dual-language localization (English & Arabic) out of the box, and leverages Firebase (Firestore, Auth, Cloud Messaging, Storage) for real-time data sync and push alerts."
+    },
+    "golden": {
+      "label": "Enterprise Implementation",
+      "title": "Golden House (ERP & MES Platform)",
+      "subtitle": "Modernizing factory operations: from paper-based to cloud-based.",
+      "p1": "A high-performance, enterprise-grade Enterprise Resource Planning (ERP) and Manufacturing Execution System (MES) designed for industrial manufacturing plants, specifically plastic pipe extrusion and injection molding facilities.",
+      "p2": "Golden House was built to modernize factory operations by transitioning a high-output manufacturing plant from outdated, paper-based logging and fragmented spreadsheets to a synchronized, secure cloud-based dashboard. The application streamlines production scheduling, tracks real-time inventory levels, records raw material usage, tracks employee attendance/finances, and generates executive financial reports—accessible from mobile, tablet, and desktop interfaces.",
+      "m1Title": "Warehouse & Inventory Management",
+      "m1b1": "Maintains real-time stock balances across Raw Materials, Finished Pipes, Injected Components, and Carton Packaging.",
+      "m1b2Part1": "Digitalizes logistics workflows with",
+      "m1b2Strong": "Goods Exit Permits",
+      "m1b2Part2": ", capturing shipping destinations, supervisors, driver IDs, and vehicle numbers.",
+      "m2Title": "Factory Floor MES",
+      "m2b1Strong": "Injection Molding Module:",
+      "m2b1": "Supervisor portals to schedule/log orders, calculate material depletion, and manage live output.",
+      "m2b2Strong": "Pipe Extrusion Module:",
+      "m2b2": "Production run counters, machine efficiency logs, and stock replenishment pipelines.",
+      "m3Title": "Financial Accounting & Expense",
+      "m3b1": "Real-time monthly summaries aggregating expenditures. Monitors Employee Loans, Petty Cash, Spare Parts, and Medical.",
+      "m3b2Strong": "External Tracker:",
+      "m3b2": "Manages raw materials sent to sub-contractors and returned parts.",
+      "m4Title": "HR & Security",
+      "m4b1": "Secure attendance check-in/out terminal for workers.",
+      "m4b2": "Coordinates benefits including housing allotments, loan repayments, and medical clinic histories.",
+      "t1": "Integrated flutter_screenutil to dynamically recalculate layout scale across Windows Desktop, Android Tablets, and iOS/Android mobile screens.",
+      "t2": "Leveraged Firestore's reactive streams (StreamBuilder) for live-updating inventory, expense totals, and active machine runs.",
+      "t3": "Utilized custom Excel parsing libraries to enable bulk inventory uploads and compile custom-date financial audits directly into shareable .xlsx sheets via native device sharing channels.",
+      "t4": "Custom authorization dynamically rendering dashboards with real-time UserStatusService triggering instant force-logouts if deactivated.",
+      "t5": "Configured FCM topic subscriptions mapped to employee roles, triggering custom local notifications that route users directly to specific in-app paths upon click."
+    },
+    "majdy": {
+      "label": "Retail Transformation",
+      "title": "Case Study: Abu Majdi Hardware & Tools",
+      "subtitle": "Comprehensive ERP, POS, and Inventory Management System",
+      "desc": "Modernizing hardware retail with a unified Flutter & Firebase dashboard. Streamlining sales, inventory auditing, and financial reporting across multiple departments.",
+      "m1Title": "Advanced Inventory",
+      "m1Desc": "Department-based auditing, 3-tier pricing, and stock alerts.",
+      "m2Title": "Sales & Return Engine",
+      "m2Desc": "Real-time invoice processing and inventory sync.",
+      "m3Title": "Financial & HR",
+      "m3Desc": "Cash register monitoring, expense tracking, and employee advances.",
+      "d1": "Goods Exit",
+      "d2": "Return Invoices",
+      "d3": "Account Statements"
+    }
+  }
+}
